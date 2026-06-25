@@ -1,0 +1,89 @@
+.reports-page {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+.reports-header h2 {
+  font-size: 18px;
+  margin: 0 0 2px;
+}
+
+.reports-header p {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  margin: 0 0 18px;
+}
+
+.reports-empty,
+.reports-empty-state {
+  text-align: center;
+  color: var(--color-text-secondary);
+  font-size: 13px;
+  padding: 32px 0;
+}
+
+.reports-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.report-row {
+  display: block;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  background: var(--color-surface);
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.15s ease;
+}
+
+.report-row:hover {
+  border-color: var(--color-border-strong);
+}
+
+.report-row-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.report-row-title {
+  font-size: 13px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.report-row-meta {
+  font-size: 11px;
+  color: var(--color-text-tertiary);
+  margin: 2px 0 0;
+}
+
+.report-row-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 8px;
+}
+
+.upvote-note {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: var(--color-text-secondary);
+}
+
+.countdown-note {
+  font-size: 11px;
+  color: #993c1d;
+}
+
+.countdown-note.overdue {
+  color: #a32d2d;
+  font-weight: 600;
+}

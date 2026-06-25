@@ -1,0 +1,157 @@
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-bg);
+  padding: 24px 16px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 400px;
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+
+.login-header {
+  background: var(--color-primary);
+  padding: 32px 24px;
+  text-align: center;
+}
+
+.login-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+}
+
+.login-header h1 {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 600;
+  margin: 8px 0 2px;
+}
+
+.login-header p {
+  color: #b5d4f4;
+  font-size: 13px;
+  margin: 0;
+}
+
+.login-body {
+  padding: 24px;
+}
+
+.login-step-title {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0 0 4px;
+}
+
+.login-step-sub {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  margin: 0 0 18px;
+}
+
+.field-label {
+  display: block;
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  margin-bottom: 6px;
+}
+
+input[type='tel'] {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text-primary);
+}
+
+.mobile-input-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.country-code {
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  background: var(--color-bg);
+  color: var(--color-text-secondary);
+  font-size: 14px;
+}
+
+.mobile-input-row input {
+  flex: 1;
+}
+
+.otp-input-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.otp-box {
+  width: 42px;
+  height: 46px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 0;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+}
+
+.resend-text {
+  font-size: 12px;
+  color: var(--color-text-tertiary);
+  margin: 0 0 16px;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  color: var(--color-primary);
+  font-size: 12px;
+  font-weight: 500;
+  padding: 0;
+}
+
+.btn-primary {
+  width: 100%;
+  background: var(--color-primary);
+  color: #ffffff;
+  border: none;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 12px;
+  border-radius: var(--radius-md);
+  transition: background 0.15s ease;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--color-primary-dark);
+}
+
+.btn-primary:disabled {
+  background: var(--color-border-strong);
+  cursor: not-allowed;
+}
+
+.form-error {
+  color: #a32d2d;
+  font-size: 12px;
+  margin: 0 0 12px;
+}

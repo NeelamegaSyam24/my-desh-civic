@@ -1,0 +1,139 @@
+.dashboard {
+  padding: 28px 32px 48px;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.dashboard-header h1 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 2px;
+}
+
+.dashboard-header p {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.stat-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 16px;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.stat-value {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 6px 0 0;
+}
+
+.stat-value.overdue {
+  color: #a32d2d;
+}
+
+.filter-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.filter-chip {
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  border-radius: var(--radius-sm);
+  padding: 6px 14px;
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  font-weight: 500;
+}
+
+.filter-chip.active {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  background: var(--color-primary-light);
+}
+
+.filter-chip.danger.active {
+  border-color: #a32d2d;
+  color: #a32d2d;
+  background: #fcebeb;
+}
+
+.dashboard-loading {
+  text-align: center;
+  color: var(--color-text-secondary);
+  font-size: 13px;
+  padding: 32px 0;
+}
+
+.queue-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.queue-table thead tr {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.queue-table th {
+  text-align: left;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  padding: 10px 14px;
+}
+
+.queue-table td {
+  padding: 12px 14px;
+  font-size: 13px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.queue-table tbody tr {
+  cursor: pointer;
+}
+
+.queue-table tbody tr:hover {
+  background: var(--color-bg);
+}
+
+.queue-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.code-cell {
+  color: var(--color-text-tertiary);
+  font-family: ui-monospace, monospace;
+  font-size: 12px;
+}
+
+.chevron-cell {
+  text-align: right;
+  color: var(--color-text-tertiary);
+  font-size: 16px;
+}
